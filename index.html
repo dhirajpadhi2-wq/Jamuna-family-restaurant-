@@ -1,25 +1,57 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 
-<title>Jamuna Family Restaurant & Hotel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamuna Family Restaurant & Hotel</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
 
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
 body{
 font-family:Poppins;
-margin:0;
 background:#fafafa;
+scroll-behavior:smooth;
 }
+
+/* NAVBAR */
+
+nav{
+background:#111;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-size:14px;
+}
+
+/* HERO */
 
 header{
 height:90vh;
-background:url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5");
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5");
 background-size:cover;
+background-position:center;
 color:white;
 display:flex;
 align-items:center;
@@ -28,27 +60,36 @@ text-align:center;
 }
 
 .hero h1{
-font-size:45px;
+font-size:48px;
 }
 
 .hero p{
 font-size:20px;
+margin:20px 0;
 }
 
 .btn{
 background:#25D366;
 padding:12px 25px;
-color:white;
 border-radius:30px;
+color:white;
 text-decoration:none;
-margin:10px;
+margin:5px;
 display:inline-block;
 }
 
+/* SECTION */
+
 section{
-padding:60px 10%;
+padding:70px 8%;
 text-align:center;
 }
+
+h2{
+margin-bottom:40px;
+}
+
+/* GRID */
 
 .grid{
 display:grid;
@@ -56,11 +97,18 @@ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
 gap:20px;
 }
 
+/* CARD */
+
 .card{
 background:white;
 padding:20px;
 border-radius:10px;
 box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
 }
 
 .card img{
@@ -78,17 +126,82 @@ border-radius:25px;
 text-decoration:none;
 }
 
+/* FILTER */
+
+.filter button{
+padding:10px 20px;
+margin:5px;
+border:none;
+background:#111;
+color:white;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* FORM */
+
+form{
+max-width:500px;
+margin:auto;
+}
+
+form input, form button{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+form button{
+background:#25D366;
+color:white;
+border:none;
+}
+
+/* MAP */
+
 .map iframe{
 width:100%;
 height:350px;
 border:0;
 }
 
+/* WHATSAPP FLOAT */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+
 footer{
 background:#111;
 color:white;
 text-align:center;
-padding:20px;
+padding:30px;
 }
 
 </style>
@@ -96,6 +209,25 @@ padding:20px;
 </head>
 
 <body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div><b>Jamuna Restaurant</b></div>
+
+<div>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#location">Location</a>
+</div>
+
+</nav>
+
+
+<!-- HERO -->
 
 <header>
 
@@ -105,106 +237,51 @@ padding:20px;
 
 <p>Best Highway Family Restaurant in Chandikhol</p>
 
-<a class="btn" href="https://wa.me/919777277552?text=Hello%20I%20want%20to%20order%20food">Order on WhatsApp</a>
+<a class="btn" href="https://wa.me/919777277552?text=Hello%20I%20want%20to%20order%20food">
+Order on WhatsApp
+</a>
 
-<a class="btn" href="tel:9777277552">Call Restaurant</a>
+<a class="btn" href="tel:9777277552">
+Call Restaurant
+</a>
 
 </div>
 
 </header>
 
 
-<section>
+<!-- MENU -->
 
-<h2>Our Specialties</h2>
-
-<div class="grid">
-
-<div class="card">
-
-<h3>Indian Food</h3>
-
-<p>Authentic Indian meals loved by travellers.</p>
-
-</div>
-
-<div class="card">
-
-<h3>Chinese</h3>
-
-<p>Delicious Chinese dishes prepared fresh.</p>
-
-</div>
-
-<div class="card">
-
-<h3>Tandoor</h3>
-
-<p>Hot tandoori roti & grilled dishes.</p>
-
-</div>
-
-<div class="card">
-
-<h3>South Indian</h3>
-
-<p>Dosa, idli and tasty tiffin items.</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section>
+<section id="menu">
 
 <h2>Popular Dishes</h2>
 
+<div class="filter">
+
+<button onclick="filterMenu('all')">All</button>
+<button onclick="filterMenu('veg')">Veg</button>
+<button onclick="filterMenu('nonveg')">Non-Veg</button>
+
+</div>
+
 <div class="grid">
 
-<div class="card">
-
+<div class="card nonveg">
 <img src="https://images.unsplash.com/photo-1604908176997-4311c5e7f1d3">
-
 <h3>Chicken Biryani</h3>
-
-<a class="order" href="https://wa.me/919777277552?text=Hello%20I%20want%20to%20order%20Chicken%20Biryani">
-
-Order on WhatsApp
-
-</a>
-
+<a class="order" href="https://wa.me/919777277552?text=Order%20Chicken%20Biryani">Order</a>
 </div>
 
-
-<div class="card">
-
+<div class="card nonveg">
 <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
-
 <h3>Butter Chicken</h3>
-
-<a class="order" href="https://wa.me/919777277552?text=Hello%20I%20want%20to%20order%20Butter%20Chicken">
-
-Order on WhatsApp
-
-</a>
-
+<a class="order" href="https://wa.me/919777277552?text=Order%20Butter%20Chicken">Order</a>
 </div>
 
-
-<div class="card">
-
+<div class="card veg">
 <img src="https://images.unsplash.com/photo-1625943553852-781c6dd46faa">
-
 <h3>Paneer Tikka</h3>
-
-<a class="order" href="https://wa.me/919777277552?text=Hello%20I%20want%20to%20order%20Paneer%20Tikka">
-
-Order on WhatsApp
-
-</a>
-
+<a class="order" href="https://wa.me/919777277552?text=Order%20Paneer%20Tikka">Order</a>
 </div>
 
 </div>
@@ -212,9 +289,80 @@ Order on WhatsApp
 </section>
 
 
-<section class="map">
+<!-- GALLERY -->
 
-<h2>Find Us On Google Maps</h2>
+<section id="gallery">
+
+<h2>Food Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section id="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="grid">
+
+<div class="card">
+⭐ ⭐ ⭐ ⭐ ⭐
+<p>Very tasty food and good service.</p>
+</div>
+
+<div class="card">
+⭐ ⭐ ⭐ ⭐ ⭐
+<p>Perfect stop for travellers on highway.</p>
+</div>
+
+<div class="card">
+⭐ ⭐ ⭐ ⭐ ⭐
+<p>Family friendly and delicious meals.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TABLE BOOKING -->
+
+<section>
+
+<h2>Reserve Your Table</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="date" required>
+
+<input type="time" required>
+
+<button>Book Table</button>
+
+</form>
+
+</section>
+
+
+<!-- MAP -->
+
+<section id="location" class="map">
+
+<h2>Find Us on Google Maps</h2>
 
 <iframe src="https://maps.google.com/maps?q=Jamuna%20Family%20Restaurant%20Chandikhol&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
 
@@ -228,6 +376,36 @@ Order on WhatsApp
 <p>Phone: 097772 77552</p>
 
 </footer>
+
+
+<a class="whatsapp" href="https://wa.me/919777277552">Chat on WhatsApp</a>
+
+
+<script>
+
+function filterMenu(type){
+
+let items=document.querySelectorAll(".card");
+
+items.forEach(function(item){
+
+if(type=="all"){
+item.style.display="block";
+}
+
+else if(item.classList.contains(type)){
+item.style.display="block";
+}
+
+else{
+item.style.display="none";
+}
+
+});
+
+}
+
+</script>
 
 </body>
 </html>
